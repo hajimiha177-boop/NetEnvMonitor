@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网境通</string>
+    <string name="app_subtitle">网络环境监测</string>
+    <string name="phone_permission_rationale">用于识别 4G/5G 与双卡运营商信息，拒绝后仍可完成其余检测。</string>
+</resources>
